@@ -1,0 +1,17 @@
+# Binaries
+/self_learning_load_balancer
+/demo_backend
+*.exe
+*.out
+*.test
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Go
+bin/
+coverage.out
